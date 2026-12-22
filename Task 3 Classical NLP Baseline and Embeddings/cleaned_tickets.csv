@@ -1,0 +1,401 @@
+text,category,tokens,cleaned_text
+My account verification failed,Account,"['my', 'account', 'verification', 'failed']",my account verification failed
+I was charged an extra fee,Billing,"['i', 'was', 'charged', 'an', 'extra', 'fee']",i was charged an extra fee
+The software stopped working,Technical,"['the', 'software', 'stopped', 'working']",the software stopped working
+The application is not responding,Technical,"['the', 'application', 'is', 'not', 'responding']",the application is not responding
+My profile information is incorrect,Account,"['my', 'profile', 'information', 'is', 'incorrect']",my profile information is incorrect
+I need to change my phone number,Account,"['i', 'need', 'to', 'change', 'my', 'phone', 'number']",i need to change my phone number
+The application keeps crashing,Technical,"['the', 'application', 'keeps', 'crashing']",the application keeps crashing
+The website is loading very slowly,Technical,"['the', 'website', 'is', 'loading', 'very', 'slowly']",the website is loading very slowly
+I cannot verify my account,Account,"['i', 'cannot', 'verify', 'my', 'account']",i cannot verify my account
+My account has been locked,Account,"['my', 'account', 'has', 'been', 'locked']",my account has been locked
+The website is loading very slowly,Technical,"['the', 'website', 'is', 'loading', 'very', 'slowly']",the website is loading very slowly
+Where can I find your help center,General,"['where', 'can', 'i', 'find', 'your', 'help', 'center']",where can i find your help center
+The invoice amount is incorrect,Billing,"['the', 'invoice', 'amount', 'is', 'incorrect']",the invoice amount is incorrect
+I need assistance with your service,General,"['i', 'need', 'assistance', 'with', 'your', 'service']",i need assistance with your service
+Can you provide more details,General,"['can', 'you', 'provide', 'more', 'details']",can you provide more details
+Please explain your services,General,"['please', 'explain', 'your', 'services']",please explain your services
+My subscription payment failed,Billing,"['my', 'subscription', 'payment', 'failed']",my subscription payment failed
+I cannot verify my account,Account,"['i', 'cannot', 'verify', 'my', 'account']",i cannot verify my account
+I cannot download my receipt,Billing,"['i', 'cannot', 'download', 'my', 'receipt']",i cannot download my receipt
+My subscription payment failed,Billing,"['my', 'subscription', 'payment', 'failed']",my subscription payment failed
+I want to reset my password,Account,"['i', 'want', 'to', 'reset', 'my', 'password']",i want to reset my password
+The page is displaying incorrectly,Technical,"['the', 'page', 'is', 'displaying', 'incorrectly']",the page is displaying incorrectly
+I want to reset my password,Account,"['i', 'want', 'to', 'reset', 'my', 'password']",i want to reset my password
+I want to cancel my billing plan,Billing,"['i', 'want', 'to', 'cancel', 'my', 'billing', 'plan']",i want to cancel my billing plan
+I cannot download my receipt,Billing,"['i', 'cannot', 'download', 'my', 'receipt']",i cannot download my receipt
+The invoice amount is incorrect,Billing,"['the', 'invoice', 'amount', 'is', 'incorrect']",the invoice amount is incorrect
+The software stopped working,Technical,"['the', 'software', 'stopped', 'working']",the software stopped working
+Why is my invoice incorrect,Billing,"['why', 'is', 'my', 'invoice', 'incorrect']",why is my invoice incorrect
+Can you provide more details,General,"['can', 'you', 'provide', 'more', 'details']",can you provide more details
+What are your working hours,General,"['what', 'are', 'your', 'working', 'hours']",what are your working hours
+My account verification failed,Account,"['my', 'account', 'verification', 'failed']",my account verification failed
+Please update my email address,Account,"['please', 'update', 'my', 'email', 'address']",please update my email address
+I forgot my username,Account,"['i', 'forgot', 'my', 'username']",i forgot my username
+My account verification failed,Account,"['my', 'account', 'verification', 'failed']",my account verification failed
+Please send my payment receipt,Billing,"['please', 'send', 'my', 'payment', 'receipt']",please send my payment receipt
+I was charged an extra fee,Billing,"['i', 'was', 'charged', 'an', 'extra', 'fee']",i was charged an extra fee
+Please explain your services,General,"['please', 'explain', 'your', 'services']",please explain your services
+I cannot log into my account,Account,"['i', 'cannot', 'log', 'into', 'my', 'account']",i cannot log into my account
+I cannot download my receipt,Billing,"['i', 'cannot', 'download', 'my', 'receipt']",i cannot download my receipt
+Please update my email address,Account,"['please', 'update', 'my', 'email', 'address']",please update my email address
+I have a general question,General,"['i', 'have', 'a', 'general', 'question']",i have a general question
+My account verification failed,Account,"['my', 'account', 'verification', 'failed']",my account verification failed
+I cannot log into my account,Account,"['i', 'cannot', 'log', 'into', 'my', 'account']",i cannot log into my account
+I need more information about your service,General,"['i', 'need', 'more', 'information', 'about', 'your', 'service']",i need more information about your service
+I cannot download my receipt,Billing,"['i', 'cannot', 'download', 'my', 'receipt']",i cannot download my receipt
+How can I contact customer support,General,"['how', 'can', 'i', 'contact', 'customer', 'support']",how can i contact customer support
+I cannot log into my account,Account,"['i', 'cannot', 'log', 'into', 'my', 'account']",i cannot log into my account
+I want to cancel my billing plan,Billing,"['i', 'want', 'to', 'cancel', 'my', 'billing', 'plan']",i want to cancel my billing plan
+What are your working hours,General,"['what', 'are', 'your', 'working', 'hours']",what are your working hours
+I cannot upload my documents,Technical,"['i', 'cannot', 'upload', 'my', 'documents']",i cannot upload my documents
+My dashboard is not working,Technical,"['my', 'dashboard', 'is', 'not', 'working']",my dashboard is not working
+My credit card was declined,Billing,"['my', 'credit', 'card', 'was', 'declined']",my credit card was declined
+How can I contact customer support,General,"['how', 'can', 'i', 'contact', 'customer', 'support']",how can i contact customer support
+Please send my payment receipt,Billing,"['please', 'send', 'my', 'payment', 'receipt']",please send my payment receipt
+I cannot verify my account,Account,"['i', 'cannot', 'verify', 'my', 'account']",i cannot verify my account
+The application is not responding,Technical,"['the', 'application', 'is', 'not', 'responding']",the application is not responding
+Please update my email address,Account,"['please', 'update', 'my', 'email', 'address']",please update my email address
+Please send my payment receipt,Billing,"['please', 'send', 'my', 'payment', 'receipt']",please send my payment receipt
+Please explain your services,General,"['please', 'explain', 'your', 'services']",please explain your services
+Where can I find your help center,General,"['where', 'can', 'i', 'find', 'your', 'help', 'center']",where can i find your help center
+The invoice amount is incorrect,Billing,"['the', 'invoice', 'amount', 'is', 'incorrect']",the invoice amount is incorrect
+Where can I find your help center,General,"['where', 'can', 'i', 'find', 'your', 'help', 'center']",where can i find your help center
+My credit card was declined,Billing,"['my', 'credit', 'card', 'was', 'declined']",my credit card was declined
+Why is my invoice incorrect,Billing,"['why', 'is', 'my', 'invoice', 'incorrect']",why is my invoice incorrect
+The application keeps crashing,Technical,"['the', 'application', 'keeps', 'crashing']",the application keeps crashing
+I need a refund for my order,Billing,"['i', 'need', 'a', 'refund', 'for', 'my', 'order']",i need a refund for my order
+I have a general question,General,"['i', 'have', 'a', 'general', 'question']",i have a general question
+The application keeps crashing,Technical,"['the', 'application', 'keeps', 'crashing']",the application keeps crashing
+I am facing a login page error,Technical,"['i', 'am', 'facing', 'a', 'login', 'page', 'error']",i am facing a login page error
+I cannot upload my documents,Technical,"['i', 'cannot', 'upload', 'my', 'documents']",i cannot upload my documents
+I need to change my phone number,Account,"['i', 'need', 'to', 'change', 'my', 'phone', 'number']",i need to change my phone number
+I want to know about your company,General,"['i', 'want', 'to', 'know', 'about', 'your', 'company']",i want to know about your company
+My payment was deducted twice,Billing,"['my', 'payment', 'was', 'deducted', 'twice']",my payment was deducted twice
+Please send my payment receipt,Billing,"['please', 'send', 'my', 'payment', 'receipt']",please send my payment receipt
+Where can I find your help center,General,"['where', 'can', 'i', 'find', 'your', 'help', 'center']",where can i find your help center
+Thank you for your support,General,"['thank', 'you', 'for', 'your', 'support']",thank you for your support
+I forgot my username,Account,"['i', 'forgot', 'my', 'username']",i forgot my username
+I was charged an extra fee,Billing,"['i', 'was', 'charged', 'an', 'extra', 'fee']",i was charged an extra fee
+The website is loading very slowly,Technical,"['the', 'website', 'is', 'loading', 'very', 'slowly']",the website is loading very slowly
+Please send my payment receipt,Billing,"['please', 'send', 'my', 'payment', 'receipt']",please send my payment receipt
+The application is not responding,Technical,"['the', 'application', 'is', 'not', 'responding']",the application is not responding
+The application keeps crashing,Technical,"['the', 'application', 'keeps', 'crashing']",the application keeps crashing
+I need more information about your service,General,"['i', 'need', 'more', 'information', 'about', 'your', 'service']",i need more information about your service
+I want to delete my account,Account,"['i', 'want', 'to', 'delete', 'my', 'account']",i want to delete my account
+I cannot log into my account,Account,"['i', 'cannot', 'log', 'into', 'my', 'account']",i cannot log into my account
+I was charged an extra fee,Billing,"['i', 'was', 'charged', 'an', 'extra', 'fee']",i was charged an extra fee
+The server connection failed,Technical,"['the', 'server', 'connection', 'failed']",the server connection failed
+Please update my email address,Account,"['please', 'update', 'my', 'email', 'address']",please update my email address
+I want to cancel my billing plan,Billing,"['i', 'want', 'to', 'cancel', 'my', 'billing', 'plan']",i want to cancel my billing plan
+I want to reset my password,Account,"['i', 'want', 'to', 'reset', 'my', 'password']",i want to reset my password
+I need to change my phone number,Account,"['i', 'need', 'to', 'change', 'my', 'phone', 'number']",i need to change my phone number
+I want to reset my password,Account,"['i', 'want', 'to', 'reset', 'my', 'password']",i want to reset my password
+I have a general question,General,"['i', 'have', 'a', 'general', 'question']",i have a general question
+I am facing a login page error,Technical,"['i', 'am', 'facing', 'a', 'login', 'page', 'error']",i am facing a login page error
+My dashboard is not working,Technical,"['my', 'dashboard', 'is', 'not', 'working']",my dashboard is not working
+My subscription payment failed,Billing,"['my', 'subscription', 'payment', 'failed']",my subscription payment failed
+I cannot download my receipt,Billing,"['i', 'cannot', 'download', 'my', 'receipt']",i cannot download my receipt
+I have a general question,General,"['i', 'have', 'a', 'general', 'question']",i have a general question
+I need assistance with your service,General,"['i', 'need', 'assistance', 'with', 'your', 'service']",i need assistance with your service
+The application keeps crashing,Technical,"['the', 'application', 'keeps', 'crashing']",the application keeps crashing
+The application keeps crashing,Technical,"['the', 'application', 'keeps', 'crashing']",the application keeps crashing
+The page is displaying incorrectly,Technical,"['the', 'page', 'is', 'displaying', 'incorrectly']",the page is displaying incorrectly
+I want to know about your company,General,"['i', 'want', 'to', 'know', 'about', 'your', 'company']",i want to know about your company
+Please update my email address,Account,"['please', 'update', 'my', 'email', 'address']",please update my email address
+My profile information is incorrect,Account,"['my', 'profile', 'information', 'is', 'incorrect']",my profile information is incorrect
+The software stopped working,Technical,"['the', 'software', 'stopped', 'working']",the software stopped working
+I want to cancel my billing plan,Billing,"['i', 'want', 'to', 'cancel', 'my', 'billing', 'plan']",i want to cancel my billing plan
+I want to reset my password,Account,"['i', 'want', 'to', 'reset', 'my', 'password']",i want to reset my password
+The page is displaying incorrectly,Technical,"['the', 'page', 'is', 'displaying', 'incorrectly']",the page is displaying incorrectly
+I want to reset my password,Account,"['i', 'want', 'to', 'reset', 'my', 'password']",i want to reset my password
+I forgot my username,Account,"['i', 'forgot', 'my', 'username']",i forgot my username
+Where can I find your help center,General,"['where', 'can', 'i', 'find', 'your', 'help', 'center']",where can i find your help center
+I need to change my phone number,Account,"['i', 'need', 'to', 'change', 'my', 'phone', 'number']",i need to change my phone number
+Please update my email address,Account,"['please', 'update', 'my', 'email', 'address']",please update my email address
+I cannot upload my documents,Technical,"['i', 'cannot', 'upload', 'my', 'documents']",i cannot upload my documents
+My credit card was declined,Billing,"['my', 'credit', 'card', 'was', 'declined']",my credit card was declined
+I need a refund for my order,Billing,"['i', 'need', 'a', 'refund', 'for', 'my', 'order']",i need a refund for my order
+I forgot my username,Account,"['i', 'forgot', 'my', 'username']",i forgot my username
+I need more information about your service,General,"['i', 'need', 'more', 'information', 'about', 'your', 'service']",i need more information about your service
+I cannot download my receipt,Billing,"['i', 'cannot', 'download', 'my', 'receipt']",i cannot download my receipt
+I want to know about your company,General,"['i', 'want', 'to', 'know', 'about', 'your', 'company']",i want to know about your company
+My credit card was declined,Billing,"['my', 'credit', 'card', 'was', 'declined']",my credit card was declined
+Can you provide more details,General,"['can', 'you', 'provide', 'more', 'details']",can you provide more details
+I want to reset my password,Account,"['i', 'want', 'to', 'reset', 'my', 'password']",i want to reset my password
+The page is displaying incorrectly,Technical,"['the', 'page', 'is', 'displaying', 'incorrectly']",the page is displaying incorrectly
+The page is displaying incorrectly,Technical,"['the', 'page', 'is', 'displaying', 'incorrectly']",the page is displaying incorrectly
+The software stopped working,Technical,"['the', 'software', 'stopped', 'working']",the software stopped working
+I cannot upload my documents,Technical,"['i', 'cannot', 'upload', 'my', 'documents']",i cannot upload my documents
+I cannot download my receipt,Billing,"['i', 'cannot', 'download', 'my', 'receipt']",i cannot download my receipt
+I cannot log into my account,Account,"['i', 'cannot', 'log', 'into', 'my', 'account']",i cannot log into my account
+The software stopped working,Technical,"['the', 'software', 'stopped', 'working']",the software stopped working
+I cannot verify my account,Account,"['i', 'cannot', 'verify', 'my', 'account']",i cannot verify my account
+I need to change my phone number,Account,"['i', 'need', 'to', 'change', 'my', 'phone', 'number']",i need to change my phone number
+I am facing a login page error,Technical,"['i', 'am', 'facing', 'a', 'login', 'page', 'error']",i am facing a login page error
+Please explain your services,General,"['please', 'explain', 'your', 'services']",please explain your services
+I want to know about your company,General,"['i', 'want', 'to', 'know', 'about', 'your', 'company']",i want to know about your company
+The website is loading very slowly,Technical,"['the', 'website', 'is', 'loading', 'very', 'slowly']",the website is loading very slowly
+What are your working hours,General,"['what', 'are', 'your', 'working', 'hours']",what are your working hours
+The application is not responding,Technical,"['the', 'application', 'is', 'not', 'responding']",the application is not responding
+I need more information about your service,General,"['i', 'need', 'more', 'information', 'about', 'your', 'service']",i need more information about your service
+Thank you for your support,General,"['thank', 'you', 'for', 'your', 'support']",thank you for your support
+I cannot upload my documents,Technical,"['i', 'cannot', 'upload', 'my', 'documents']",i cannot upload my documents
+My screen is showing an error,Technical,"['my', 'screen', 'is', 'showing', 'an', 'error']",my screen is showing an error
+Please send my payment receipt,Billing,"['please', 'send', 'my', 'payment', 'receipt']",please send my payment receipt
+I have a general question,General,"['i', 'have', 'a', 'general', 'question']",i have a general question
+Thank you for your support,General,"['thank', 'you', 'for', 'your', 'support']",thank you for your support
+My dashboard is not working,Technical,"['my', 'dashboard', 'is', 'not', 'working']",my dashboard is not working
+I want to reset my password,Account,"['i', 'want', 'to', 'reset', 'my', 'password']",i want to reset my password
+My payment was deducted twice,Billing,"['my', 'payment', 'was', 'deducted', 'twice']",my payment was deducted twice
+What are your working hours,General,"['what', 'are', 'your', 'working', 'hours']",what are your working hours
+My screen is showing an error,Technical,"['my', 'screen', 'is', 'showing', 'an', 'error']",my screen is showing an error
+I cannot verify my account,Account,"['i', 'cannot', 'verify', 'my', 'account']",i cannot verify my account
+The invoice amount is incorrect,Billing,"['the', 'invoice', 'amount', 'is', 'incorrect']",the invoice amount is incorrect
+The application is not responding,Technical,"['the', 'application', 'is', 'not', 'responding']",the application is not responding
+The server connection failed,Technical,"['the', 'server', 'connection', 'failed']",the server connection failed
+Why is my invoice incorrect,Billing,"['why', 'is', 'my', 'invoice', 'incorrect']",why is my invoice incorrect
+I cannot verify my account,Account,"['i', 'cannot', 'verify', 'my', 'account']",i cannot verify my account
+I am facing a login page error,Technical,"['i', 'am', 'facing', 'a', 'login', 'page', 'error']",i am facing a login page error
+The server connection failed,Technical,"['the', 'server', 'connection', 'failed']",the server connection failed
+I need more information about your service,General,"['i', 'need', 'more', 'information', 'about', 'your', 'service']",i need more information about your service
+I need to change my phone number,Account,"['i', 'need', 'to', 'change', 'my', 'phone', 'number']",i need to change my phone number
+I cannot log into my account,Account,"['i', 'cannot', 'log', 'into', 'my', 'account']",i cannot log into my account
+Where can I find your help center,General,"['where', 'can', 'i', 'find', 'your', 'help', 'center']",where can i find your help center
+I need to change my phone number,Account,"['i', 'need', 'to', 'change', 'my', 'phone', 'number']",i need to change my phone number
+My payment was deducted twice,Billing,"['my', 'payment', 'was', 'deducted', 'twice']",my payment was deducted twice
+My screen is showing an error,Technical,"['my', 'screen', 'is', 'showing', 'an', 'error']",my screen is showing an error
+I cannot upload my documents,Technical,"['i', 'cannot', 'upload', 'my', 'documents']",i cannot upload my documents
+I was charged an extra fee,Billing,"['i', 'was', 'charged', 'an', 'extra', 'fee']",i was charged an extra fee
+The invoice amount is incorrect,Billing,"['the', 'invoice', 'amount', 'is', 'incorrect']",the invoice amount is incorrect
+Thank you for your support,General,"['thank', 'you', 'for', 'your', 'support']",thank you for your support
+I am facing a login page error,Technical,"['i', 'am', 'facing', 'a', 'login', 'page', 'error']",i am facing a login page error
+What are your working hours,General,"['what', 'are', 'your', 'working', 'hours']",what are your working hours
+I cannot verify my account,Account,"['i', 'cannot', 'verify', 'my', 'account']",i cannot verify my account
+The invoice amount is incorrect,Billing,"['the', 'invoice', 'amount', 'is', 'incorrect']",the invoice amount is incorrect
+I need assistance with your service,General,"['i', 'need', 'assistance', 'with', 'your', 'service']",i need assistance with your service
+My profile information is incorrect,Account,"['my', 'profile', 'information', 'is', 'incorrect']",my profile information is incorrect
+The page is displaying incorrectly,Technical,"['the', 'page', 'is', 'displaying', 'incorrectly']",the page is displaying incorrectly
+My profile information is incorrect,Account,"['my', 'profile', 'information', 'is', 'incorrect']",my profile information is incorrect
+My screen is showing an error,Technical,"['my', 'screen', 'is', 'showing', 'an', 'error']",my screen is showing an error
+My account has been locked,Account,"['my', 'account', 'has', 'been', 'locked']",my account has been locked
+I cannot verify my account,Account,"['i', 'cannot', 'verify', 'my', 'account']",i cannot verify my account
+My credit card was declined,Billing,"['my', 'credit', 'card', 'was', 'declined']",my credit card was declined
+Please explain your services,General,"['please', 'explain', 'your', 'services']",please explain your services
+Please update my email address,Account,"['please', 'update', 'my', 'email', 'address']",please update my email address
+Please explain your services,General,"['please', 'explain', 'your', 'services']",please explain your services
+My payment was deducted twice,Billing,"['my', 'payment', 'was', 'deducted', 'twice']",my payment was deducted twice
+My dashboard is not working,Technical,"['my', 'dashboard', 'is', 'not', 'working']",my dashboard is not working
+The website is loading very slowly,Technical,"['the', 'website', 'is', 'loading', 'very', 'slowly']",the website is loading very slowly
+How can I contact customer support,General,"['how', 'can', 'i', 'contact', 'customer', 'support']",how can i contact customer support
+My account has been locked,Account,"['my', 'account', 'has', 'been', 'locked']",my account has been locked
+Can you provide more details,General,"['can', 'you', 'provide', 'more', 'details']",can you provide more details
+My screen is showing an error,Technical,"['my', 'screen', 'is', 'showing', 'an', 'error']",my screen is showing an error
+The website is loading very slowly,Technical,"['the', 'website', 'is', 'loading', 'very', 'slowly']",the website is loading very slowly
+I need assistance with your service,General,"['i', 'need', 'assistance', 'with', 'your', 'service']",i need assistance with your service
+The website is loading very slowly,Technical,"['the', 'website', 'is', 'loading', 'very', 'slowly']",the website is loading very slowly
+I need assistance with your service,General,"['i', 'need', 'assistance', 'with', 'your', 'service']",i need assistance with your service
+I need more information about your service,General,"['i', 'need', 'more', 'information', 'about', 'your', 'service']",i need more information about your service
+Please explain your services,General,"['please', 'explain', 'your', 'services']",please explain your services
+I want to know about your company,General,"['i', 'want', 'to', 'know', 'about', 'your', 'company']",i want to know about your company
+My account verification failed,Account,"['my', 'account', 'verification', 'failed']",my account verification failed
+I was charged an extra fee,Billing,"['i', 'was', 'charged', 'an', 'extra', 'fee']",i was charged an extra fee
+My profile information is incorrect,Account,"['my', 'profile', 'information', 'is', 'incorrect']",my profile information is incorrect
+I want to delete my account,Account,"['i', 'want', 'to', 'delete', 'my', 'account']",i want to delete my account
+I cannot verify my account,Account,"['i', 'cannot', 'verify', 'my', 'account']",i cannot verify my account
+I want to cancel my billing plan,Billing,"['i', 'want', 'to', 'cancel', 'my', 'billing', 'plan']",i want to cancel my billing plan
+Why is my invoice incorrect,Billing,"['why', 'is', 'my', 'invoice', 'incorrect']",why is my invoice incorrect
+Where can I find your help center,General,"['where', 'can', 'i', 'find', 'your', 'help', 'center']",where can i find your help center
+My screen is showing an error,Technical,"['my', 'screen', 'is', 'showing', 'an', 'error']",my screen is showing an error
+The software stopped working,Technical,"['the', 'software', 'stopped', 'working']",the software stopped working
+I cannot log into my account,Account,"['i', 'cannot', 'log', 'into', 'my', 'account']",i cannot log into my account
+My account has been locked,Account,"['my', 'account', 'has', 'been', 'locked']",my account has been locked
+The server connection failed,Technical,"['the', 'server', 'connection', 'failed']",the server connection failed
+I want to delete my account,Account,"['i', 'want', 'to', 'delete', 'my', 'account']",i want to delete my account
+Can you provide more details,General,"['can', 'you', 'provide', 'more', 'details']",can you provide more details
+I want to cancel my billing plan,Billing,"['i', 'want', 'to', 'cancel', 'my', 'billing', 'plan']",i want to cancel my billing plan
+I need to change my phone number,Account,"['i', 'need', 'to', 'change', 'my', 'phone', 'number']",i need to change my phone number
+The application is not responding,Technical,"['the', 'application', 'is', 'not', 'responding']",the application is not responding
+I am facing a login page error,Technical,"['i', 'am', 'facing', 'a', 'login', 'page', 'error']",i am facing a login page error
+I need a refund for my order,Billing,"['i', 'need', 'a', 'refund', 'for', 'my', 'order']",i need a refund for my order
+My payment was deducted twice,Billing,"['my', 'payment', 'was', 'deducted', 'twice']",my payment was deducted twice
+My dashboard is not working,Technical,"['my', 'dashboard', 'is', 'not', 'working']",my dashboard is not working
+Please update my email address,Account,"['please', 'update', 'my', 'email', 'address']",please update my email address
+I was charged an extra fee,Billing,"['i', 'was', 'charged', 'an', 'extra', 'fee']",i was charged an extra fee
+I need a refund for my order,Billing,"['i', 'need', 'a', 'refund', 'for', 'my', 'order']",i need a refund for my order
+I need to change my phone number,Account,"['i', 'need', 'to', 'change', 'my', 'phone', 'number']",i need to change my phone number
+My profile information is incorrect,Account,"['my', 'profile', 'information', 'is', 'incorrect']",my profile information is incorrect
+My account has been locked,Account,"['my', 'account', 'has', 'been', 'locked']",my account has been locked
+I forgot my username,Account,"['i', 'forgot', 'my', 'username']",i forgot my username
+Why is my invoice incorrect,Billing,"['why', 'is', 'my', 'invoice', 'incorrect']",why is my invoice incorrect
+I have a general question,General,"['i', 'have', 'a', 'general', 'question']",i have a general question
+I was charged an extra fee,Billing,"['i', 'was', 'charged', 'an', 'extra', 'fee']",i was charged an extra fee
+Please explain your services,General,"['please', 'explain', 'your', 'services']",please explain your services
+Why is my invoice incorrect,Billing,"['why', 'is', 'my', 'invoice', 'incorrect']",why is my invoice incorrect
+I cannot upload my documents,Technical,"['i', 'cannot', 'upload', 'my', 'documents']",i cannot upload my documents
+My payment was deducted twice,Billing,"['my', 'payment', 'was', 'deducted', 'twice']",my payment was deducted twice
+Thank you for your support,General,"['thank', 'you', 'for', 'your', 'support']",thank you for your support
+I want to reset my password,Account,"['i', 'want', 'to', 'reset', 'my', 'password']",i want to reset my password
+What are your working hours,General,"['what', 'are', 'your', 'working', 'hours']",what are your working hours
+The page is displaying incorrectly,Technical,"['the', 'page', 'is', 'displaying', 'incorrectly']",the page is displaying incorrectly
+I need more information about your service,General,"['i', 'need', 'more', 'information', 'about', 'your', 'service']",i need more information about your service
+I need a refund for my order,Billing,"['i', 'need', 'a', 'refund', 'for', 'my', 'order']",i need a refund for my order
+I cannot log into my account,Account,"['i', 'cannot', 'log', 'into', 'my', 'account']",i cannot log into my account
+Please send my payment receipt,Billing,"['please', 'send', 'my', 'payment', 'receipt']",please send my payment receipt
+I cannot download my receipt,Billing,"['i', 'cannot', 'download', 'my', 'receipt']",i cannot download my receipt
+My payment was deducted twice,Billing,"['my', 'payment', 'was', 'deducted', 'twice']",my payment was deducted twice
+My dashboard is not working,Technical,"['my', 'dashboard', 'is', 'not', 'working']",my dashboard is not working
+I forgot my username,Account,"['i', 'forgot', 'my', 'username']",i forgot my username
+I cannot upload my documents,Technical,"['i', 'cannot', 'upload', 'my', 'documents']",i cannot upload my documents
+I want to delete my account,Account,"['i', 'want', 'to', 'delete', 'my', 'account']",i want to delete my account
+My credit card was declined,Billing,"['my', 'credit', 'card', 'was', 'declined']",my credit card was declined
+The application keeps crashing,Technical,"['the', 'application', 'keeps', 'crashing']",the application keeps crashing
+I want to reset my password,Account,"['i', 'want', 'to', 'reset', 'my', 'password']",i want to reset my password
+I want to cancel my billing plan,Billing,"['i', 'want', 'to', 'cancel', 'my', 'billing', 'plan']",i want to cancel my billing plan
+Please update my email address,Account,"['please', 'update', 'my', 'email', 'address']",please update my email address
+The page is displaying incorrectly,Technical,"['the', 'page', 'is', 'displaying', 'incorrectly']",the page is displaying incorrectly
+I need a refund for my order,Billing,"['i', 'need', 'a', 'refund', 'for', 'my', 'order']",i need a refund for my order
+My profile information is incorrect,Account,"['my', 'profile', 'information', 'is', 'incorrect']",my profile information is incorrect
+My profile information is incorrect,Account,"['my', 'profile', 'information', 'is', 'incorrect']",my profile information is incorrect
+I need a refund for my order,Billing,"['i', 'need', 'a', 'refund', 'for', 'my', 'order']",i need a refund for my order
+Where can I find your help center,General,"['where', 'can', 'i', 'find', 'your', 'help', 'center']",where can i find your help center
+My payment was deducted twice,Billing,"['my', 'payment', 'was', 'deducted', 'twice']",my payment was deducted twice
+My account has been locked,Account,"['my', 'account', 'has', 'been', 'locked']",my account has been locked
+I need more information about your service,General,"['i', 'need', 'more', 'information', 'about', 'your', 'service']",i need more information about your service
+I need assistance with your service,General,"['i', 'need', 'assistance', 'with', 'your', 'service']",i need assistance with your service
+I need more information about your service,General,"['i', 'need', 'more', 'information', 'about', 'your', 'service']",i need more information about your service
+Thank you for your support,General,"['thank', 'you', 'for', 'your', 'support']",thank you for your support
+The invoice amount is incorrect,Billing,"['the', 'invoice', 'amount', 'is', 'incorrect']",the invoice amount is incorrect
+Please send my payment receipt,Billing,"['please', 'send', 'my', 'payment', 'receipt']",please send my payment receipt
+The software stopped working,Technical,"['the', 'software', 'stopped', 'working']",the software stopped working
+My account verification failed,Account,"['my', 'account', 'verification', 'failed']",my account verification failed
+My dashboard is not working,Technical,"['my', 'dashboard', 'is', 'not', 'working']",my dashboard is not working
+I am facing a login page error,Technical,"['i', 'am', 'facing', 'a', 'login', 'page', 'error']",i am facing a login page error
+Why is my invoice incorrect,Billing,"['why', 'is', 'my', 'invoice', 'incorrect']",why is my invoice incorrect
+How can I contact customer support,General,"['how', 'can', 'i', 'contact', 'customer', 'support']",how can i contact customer support
+I want to know about your company,General,"['i', 'want', 'to', 'know', 'about', 'your', 'company']",i want to know about your company
+The invoice amount is incorrect,Billing,"['the', 'invoice', 'amount', 'is', 'incorrect']",the invoice amount is incorrect
+My credit card was declined,Billing,"['my', 'credit', 'card', 'was', 'declined']",my credit card was declined
+I was charged an extra fee,Billing,"['i', 'was', 'charged', 'an', 'extra', 'fee']",i was charged an extra fee
+My credit card was declined,Billing,"['my', 'credit', 'card', 'was', 'declined']",my credit card was declined
+My account has been locked,Account,"['my', 'account', 'has', 'been', 'locked']",my account has been locked
+I cannot log into my account,Account,"['i', 'cannot', 'log', 'into', 'my', 'account']",i cannot log into my account
+My payment was deducted twice,Billing,"['my', 'payment', 'was', 'deducted', 'twice']",my payment was deducted twice
+How can I contact customer support,General,"['how', 'can', 'i', 'contact', 'customer', 'support']",how can i contact customer support
+Can you provide more details,General,"['can', 'you', 'provide', 'more', 'details']",can you provide more details
+I forgot my username,Account,"['i', 'forgot', 'my', 'username']",i forgot my username
+My account verification failed,Account,"['my', 'account', 'verification', 'failed']",my account verification failed
+The application is not responding,Technical,"['the', 'application', 'is', 'not', 'responding']",the application is not responding
+I want to delete my account,Account,"['i', 'want', 'to', 'delete', 'my', 'account']",i want to delete my account
+Where can I find your help center,General,"['where', 'can', 'i', 'find', 'your', 'help', 'center']",where can i find your help center
+The server connection failed,Technical,"['the', 'server', 'connection', 'failed']",the server connection failed
+What are your working hours,General,"['what', 'are', 'your', 'working', 'hours']",what are your working hours
+I need assistance with your service,General,"['i', 'need', 'assistance', 'with', 'your', 'service']",i need assistance with your service
+My subscription payment failed,Billing,"['my', 'subscription', 'payment', 'failed']",my subscription payment failed
+I forgot my username,Account,"['i', 'forgot', 'my', 'username']",i forgot my username
+My account has been locked,Account,"['my', 'account', 'has', 'been', 'locked']",my account has been locked
+I want to delete my account,Account,"['i', 'want', 'to', 'delete', 'my', 'account']",i want to delete my account
+My account verification failed,Account,"['my', 'account', 'verification', 'failed']",my account verification failed
+I want to know about your company,General,"['i', 'want', 'to', 'know', 'about', 'your', 'company']",i want to know about your company
+I cannot log into my account,Account,"['i', 'cannot', 'log', 'into', 'my', 'account']",i cannot log into my account
+The software stopped working,Technical,"['the', 'software', 'stopped', 'working']",the software stopped working
+My subscription payment failed,Billing,"['my', 'subscription', 'payment', 'failed']",my subscription payment failed
+I am facing a login page error,Technical,"['i', 'am', 'facing', 'a', 'login', 'page', 'error']",i am facing a login page error
+I want to delete my account,Account,"['i', 'want', 'to', 'delete', 'my', 'account']",i want to delete my account
+My screen is showing an error,Technical,"['my', 'screen', 'is', 'showing', 'an', 'error']",my screen is showing an error
+I want to know about your company,General,"['i', 'want', 'to', 'know', 'about', 'your', 'company']",i want to know about your company
+I am facing a login page error,Technical,"['i', 'am', 'facing', 'a', 'login', 'page', 'error']",i am facing a login page error
+The invoice amount is incorrect,Billing,"['the', 'invoice', 'amount', 'is', 'incorrect']",the invoice amount is incorrect
+The server connection failed,Technical,"['the', 'server', 'connection', 'failed']",the server connection failed
+I need assistance with your service,General,"['i', 'need', 'assistance', 'with', 'your', 'service']",i need assistance with your service
+I want to delete my account,Account,"['i', 'want', 'to', 'delete', 'my', 'account']",i want to delete my account
+The software stopped working,Technical,"['the', 'software', 'stopped', 'working']",the software stopped working
+Thank you for your support,General,"['thank', 'you', 'for', 'your', 'support']",thank you for your support
+My profile information is incorrect,Account,"['my', 'profile', 'information', 'is', 'incorrect']",my profile information is incorrect
+I want to know about your company,General,"['i', 'want', 'to', 'know', 'about', 'your', 'company']",i want to know about your company
+Please explain your services,General,"['please', 'explain', 'your', 'services']",please explain your services
+Please update my email address,Account,"['please', 'update', 'my', 'email', 'address']",please update my email address
+I want to cancel my billing plan,Billing,"['i', 'want', 'to', 'cancel', 'my', 'billing', 'plan']",i want to cancel my billing plan
+How can I contact customer support,General,"['how', 'can', 'i', 'contact', 'customer', 'support']",how can i contact customer support
+My credit card was declined,Billing,"['my', 'credit', 'card', 'was', 'declined']",my credit card was declined
+The server connection failed,Technical,"['the', 'server', 'connection', 'failed']",the server connection failed
+I am facing a login page error,Technical,"['i', 'am', 'facing', 'a', 'login', 'page', 'error']",i am facing a login page error
+My screen is showing an error,Technical,"['my', 'screen', 'is', 'showing', 'an', 'error']",my screen is showing an error
+The page is displaying incorrectly,Technical,"['the', 'page', 'is', 'displaying', 'incorrectly']",the page is displaying incorrectly
+My subscription payment failed,Billing,"['my', 'subscription', 'payment', 'failed']",my subscription payment failed
+The server connection failed,Technical,"['the', 'server', 'connection', 'failed']",the server connection failed
+My account has been locked,Account,"['my', 'account', 'has', 'been', 'locked']",my account has been locked
+How can I contact customer support,General,"['how', 'can', 'i', 'contact', 'customer', 'support']",how can i contact customer support
+I want to know about your company,General,"['i', 'want', 'to', 'know', 'about', 'your', 'company']",i want to know about your company
+I need a refund for my order,Billing,"['i', 'need', 'a', 'refund', 'for', 'my', 'order']",i need a refund for my order
+I need assistance with your service,General,"['i', 'need', 'assistance', 'with', 'your', 'service']",i need assistance with your service
+What are your working hours,General,"['what', 'are', 'your', 'working', 'hours']",what are your working hours
+The software stopped working,Technical,"['the', 'software', 'stopped', 'working']",the software stopped working
+The server connection failed,Technical,"['the', 'server', 'connection', 'failed']",the server connection failed
+My subscription payment failed,Billing,"['my', 'subscription', 'payment', 'failed']",my subscription payment failed
+Please send my payment receipt,Billing,"['please', 'send', 'my', 'payment', 'receipt']",please send my payment receipt
+The invoice amount is incorrect,Billing,"['the', 'invoice', 'amount', 'is', 'incorrect']",the invoice amount is incorrect
+I want to delete my account,Account,"['i', 'want', 'to', 'delete', 'my', 'account']",i want to delete my account
+My dashboard is not working,Technical,"['my', 'dashboard', 'is', 'not', 'working']",my dashboard is not working
+I have a general question,General,"['i', 'have', 'a', 'general', 'question']",i have a general question
+How can I contact customer support,General,"['how', 'can', 'i', 'contact', 'customer', 'support']",how can i contact customer support
+The application keeps crashing,Technical,"['the', 'application', 'keeps', 'crashing']",the application keeps crashing
+My account has been locked,Account,"['my', 'account', 'has', 'been', 'locked']",my account has been locked
+My payment was deducted twice,Billing,"['my', 'payment', 'was', 'deducted', 'twice']",my payment was deducted twice
+I cannot upload my documents,Technical,"['i', 'cannot', 'upload', 'my', 'documents']",i cannot upload my documents
+My subscription payment failed,Billing,"['my', 'subscription', 'payment', 'failed']",my subscription payment failed
+I forgot my username,Account,"['i', 'forgot', 'my', 'username']",i forgot my username
+I want to delete my account,Account,"['i', 'want', 'to', 'delete', 'my', 'account']",i want to delete my account
+Why is my invoice incorrect,Billing,"['why', 'is', 'my', 'invoice', 'incorrect']",why is my invoice incorrect
+My dashboard is not working,Technical,"['my', 'dashboard', 'is', 'not', 'working']",my dashboard is not working
+Thank you for your support,General,"['thank', 'you', 'for', 'your', 'support']",thank you for your support
+The server connection failed,Technical,"['the', 'server', 'connection', 'failed']",the server connection failed
+I cannot upload my documents,Technical,"['i', 'cannot', 'upload', 'my', 'documents']",i cannot upload my documents
+I cannot download my receipt,Billing,"['i', 'cannot', 'download', 'my', 'receipt']",i cannot download my receipt
+The application is not responding,Technical,"['the', 'application', 'is', 'not', 'responding']",the application is not responding
+How can I contact customer support,General,"['how', 'can', 'i', 'contact', 'customer', 'support']",how can i contact customer support
+I need more information about your service,General,"['i', 'need', 'more', 'information', 'about', 'your', 'service']",i need more information about your service
+The website is loading very slowly,Technical,"['the', 'website', 'is', 'loading', 'very', 'slowly']",the website is loading very slowly
+The application keeps crashing,Technical,"['the', 'application', 'keeps', 'crashing']",the application keeps crashing
+I cannot download my receipt,Billing,"['i', 'cannot', 'download', 'my', 'receipt']",i cannot download my receipt
+Where can I find your help center,General,"['where', 'can', 'i', 'find', 'your', 'help', 'center']",where can i find your help center
+The application is not responding,Technical,"['the', 'application', 'is', 'not', 'responding']",the application is not responding
+Please explain your services,General,"['please', 'explain', 'your', 'services']",please explain your services
+Can you provide more details,General,"['can', 'you', 'provide', 'more', 'details']",can you provide more details
+I need a refund for my order,Billing,"['i', 'need', 'a', 'refund', 'for', 'my', 'order']",i need a refund for my order
+My subscription payment failed,Billing,"['my', 'subscription', 'payment', 'failed']",my subscription payment failed
+The website is loading very slowly,Technical,"['the', 'website', 'is', 'loading', 'very', 'slowly']",the website is loading very slowly
+How can I contact customer support,General,"['how', 'can', 'i', 'contact', 'customer', 'support']",how can i contact customer support
+My account verification failed,Account,"['my', 'account', 'verification', 'failed']",my account verification failed
+The website is loading very slowly,Technical,"['the', 'website', 'is', 'loading', 'very', 'slowly']",the website is loading very slowly
+I forgot my username,Account,"['i', 'forgot', 'my', 'username']",i forgot my username
+Can you provide more details,General,"['can', 'you', 'provide', 'more', 'details']",can you provide more details
+Thank you for your support,General,"['thank', 'you', 'for', 'your', 'support']",thank you for your support
+What are your working hours,General,"['what', 'are', 'your', 'working', 'hours']",what are your working hours
+I have a general question,General,"['i', 'have', 'a', 'general', 'question']",i have a general question
+My screen is showing an error,Technical,"['my', 'screen', 'is', 'showing', 'an', 'error']",my screen is showing an error
+I cannot verify my account,Account,"['i', 'cannot', 'verify', 'my', 'account']",i cannot verify my account
+My subscription payment failed,Billing,"['my', 'subscription', 'payment', 'failed']",my subscription payment failed
+I need assistance with your service,General,"['i', 'need', 'assistance', 'with', 'your', 'service']",i need assistance with your service
+I need to change my phone number,Account,"['i', 'need', 'to', 'change', 'my', 'phone', 'number']",i need to change my phone number
+The page is displaying incorrectly,Technical,"['the', 'page', 'is', 'displaying', 'incorrectly']",the page is displaying incorrectly
+My screen is showing an error,Technical,"['my', 'screen', 'is', 'showing', 'an', 'error']",my screen is showing an error
+I want to cancel my billing plan,Billing,"['i', 'want', 'to', 'cancel', 'my', 'billing', 'plan']",i want to cancel my billing plan
+Please send my payment receipt,Billing,"['please', 'send', 'my', 'payment', 'receipt']",please send my payment receipt
+My credit card was declined,Billing,"['my', 'credit', 'card', 'was', 'declined']",my credit card was declined
+My profile information is incorrect,Account,"['my', 'profile', 'information', 'is', 'incorrect']",my profile information is incorrect
+What are your working hours,General,"['what', 'are', 'your', 'working', 'hours']",what are your working hours
+I was charged an extra fee,Billing,"['i', 'was', 'charged', 'an', 'extra', 'fee']",i was charged an extra fee
+My account verification failed,Account,"['my', 'account', 'verification', 'failed']",my account verification failed
+I have a general question,General,"['i', 'have', 'a', 'general', 'question']",i have a general question
+I have a general question,General,"['i', 'have', 'a', 'general', 'question']",i have a general question
+Why is my invoice incorrect,Billing,"['why', 'is', 'my', 'invoice', 'incorrect']",why is my invoice incorrect
+Can you provide more details,General,"['can', 'you', 'provide', 'more', 'details']",can you provide more details
+I need a refund for my order,Billing,"['i', 'need', 'a', 'refund', 'for', 'my', 'order']",i need a refund for my order
+The application is not responding,Technical,"['the', 'application', 'is', 'not', 'responding']",the application is not responding
+My dashboard is not working,Technical,"['my', 'dashboard', 'is', 'not', 'working']",my dashboard is not working
+The application keeps crashing,Technical,"['the', 'application', 'keeps', 'crashing']",the application keeps crashing
+Thank you for your support,General,"['thank', 'you', 'for', 'your', 'support']",thank you for your support
+Why is my invoice incorrect,Billing,"['why', 'is', 'my', 'invoice', 'incorrect']",why is my invoice incorrect
+I want to cancel my billing plan,Billing,"['i', 'want', 'to', 'cancel', 'my', 'billing', 'plan']",i want to cancel my billing plan
+Can you provide more details,General,"['can', 'you', 'provide', 'more', 'details']",can you provide more details
